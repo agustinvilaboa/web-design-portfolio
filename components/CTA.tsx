@@ -1,9 +1,20 @@
 import { MessageSquare, ArrowUpRight } from "lucide-react";
 
-export default function CTA() {
-  const whatsappUrl =
-    "https://wa.me/?text=Hola%2C%20quiero%20consultar%20por%20una%20p%C3%A1gina%20web%20para%20mi%20negocio";
+// =============================================================================
+// CONFIGURACIÓN DE CONTACTO / WHATSAPP
+// Reemplazá "REEMPLAZAR_CON_MI_NUMERO" por tu número en formato internacional
+// sin símbolos '+' ni espacios ni guiones. Ejemplo: "5491123456789"
+// =============================================================================
+export const WHATSAPP_NUMBER = "5493446565728";
 
+export const WHATSAPP_MESSAGE =
+  "Hola, vi tu portfolio de diseño web y me gustaría consultar por una página para mi negocio.";
+
+export const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
+  WHATSAPP_MESSAGE
+)}`;
+
+export default function CTA() {
   return (
     <section id="contacto" className="py-24 md:py-32 relative scroll-mt-12">
       {/* Background divider */}
@@ -34,7 +45,7 @@ export default function CTA() {
 
             {/* WhatsApp CTA Button */}
             <a
-              href={whatsappUrl}
+              href={WHATSAPP_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-3 px-8 py-4 sm:py-5 rounded-2xl bg-white text-black font-semibold text-base sm:text-lg hover:bg-neutral-200 transition-all duration-200 shadow-[0_0_30px_rgba(255,255,255,0.15)] group"
