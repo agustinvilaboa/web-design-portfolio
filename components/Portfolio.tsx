@@ -62,6 +62,21 @@ const projects: Project[] = [
     tags: ["Membresías", "Programas de fuerza", "Alta conversión"],
     themeColor: "from-red-500/10 to-transparent",
   },
+  {
+    id: "casa-nord",
+    name: "CASA NORD",
+    category: "Mobiliario & Interiorismo",
+    style: "Catálogo",
+    description:
+      "Una experiencia digital premium para una marca de mobiliario contemporáneo, con catálogo de productos, categorías, proyectos a medida y contacto directo.",
+    demoUrl: "https://casa-nord-six.vercel.app/",
+    displayUrl: "casa-nord-six.vercel.app",
+    badgeText: "Proyecto conceptual / Demo",
+    mainImage: "/projects/casa-nord-hero.jpg",
+    secondaryImage: "/projects/casa-nord-detail.jpg",
+    tags: ["Catálogo", "Fichas de producto", "Proyectos a medida"],
+    themeColor: "from-orange-500/10 to-transparent",
+  },
 ];
 
 export default function Portfolio() {
